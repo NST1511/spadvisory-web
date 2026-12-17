@@ -7,7 +7,7 @@ const allNewsletters = await getCollection('newsletters', ({ data }) => !data.dr
 const sorted = allNewsletters.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
-<BaseLayout title="Bản tin — SP Advisory" description="Phân tích và nhận định thị trường từ đội ngũ S-Partners Advisory.">
+<BaseLayout title="Bản tin — S-Partners Advisory" description="Phân tích và nhận định thị trường từ đội ngũ S-Partners Advisory.">
   <section class="pt-36 pb-24 md:pb-32">
     <div class="max-w-[1200px] mx-auto px-6 md:px-12">
       <!-- Heading -->

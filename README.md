@@ -1,12 +1,12 @@
-# S-Partners Advisory Company (SP Advisory) — Web Project Guide
+# S-Partners Advisory Company — Web Project Guide
 
-Tài liệu hướng dẫn toàn diện dành cho lập trình viên và thành viên mới tham gia phát triển website **SP Advisory**.
+Tài liệu hướng dẫn toàn diện dành cho lập trình viên và thành viên mới tham gia phát triển website **S-Partners Advisory**.
 
 ---
 
 ## 1. Tổng Quan Dự Án & Hạ Tầng
 
-* **Thương hiệu:** S-Partners Advisory Company (SP Advisory) — Boutique Financial Advisory Firm.
+* **Thương hiệu:** S-Partners Advisory Company — Boutique Financial Advisory Firm.
 * **Tên miền hoạt động:**
   * Chính thức: [`https://spadvisory.com.vn`](https://spadvisory.com.vn) & [`https://www.spadvisory.com.vn`](https://www.spadvisory.com.vn)
   * Tên miền phụ / Testing: [`https://spadvisory.io.vn`](https://spadvisory.io.vn)
